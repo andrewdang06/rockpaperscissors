@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock. Paper. Scissors.</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1 class="title">Rock. Paper. Scissors.</h1>
+            <p class="subtitle">The timeless game</p>
+        </div>
+
+        <div class="score-area">
+            <div class="score-grid">
+                <div class="score-item">
+                    <div class="score-label">You</div>
+                    <div class="score-value" id="playerScore">0</div>
+                </div>
+                <div class="score-divider"></div>
+                <div class="score-item">
+                    <div class="score-label">Computer</div>
+                    <div class="score-value" id="computerScore">0</div>
+                </div>
+            </div>
+
+            <div class="result-message" id="resultText">Choose a move to start.</div>
+        </div>
+
+        <div class="grid">
+            <button class="item choice" data-choice="rock" type="button">
+                <div class="image-wrapper">
+                    <img 
+                        src="https://images.unsplash.com/photo-1764698188527-28ca21d076d7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxyb2NrJTIwc3RvbmUlMjBoYW5kJTIwZ2VzdHVyZXxlbnwxfHx8fDE3NzIwNzM2MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" 
+                        alt="Rock" 
+                        class="image"
+                    />
+                </div>
+                <p class="label">ROCK</p>
+            </button>
+
+            <button class="item choice" data-choice="paper" type="button">
+                <div class="image-wrapper">
+                    <img 
+                        src="https://images.unsplash.com/photo-1611923973164-e0e5f7f69872?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxwYXBlciUyMGhhbmQlMjBnZXN0dXJlJTIwd2hpdGV8ZW58MXx8fHwxNzcyMDczNjA2fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" 
+                        alt="Paper" 
+                        class="image"
+                    />
+                </div>
+                <p class="label">PAPER</p>
+            </button>
+
+            <button class="item choice" data-choice="scissors" type="button">
+                <div class="image-wrapper">
+                    <img 
+                        src="https://images.unsplash.com/photo-1567034866941-5acf937cb310?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzY2lzc29ycyUyMGhhbmQlMjBnZXN0dXJlJTIwZ2FtZXxlbnwxfHx8fDE3NzIwNzM2MDd8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" 
+                        alt="Scissors" 
+                        class="image"
+                    />
+                </div>
+                <p class="label">SCISSORS</p>
+            </button>
+        </div>
+
+        <div class="footer">
+            <p class="footer-text">EST. 200 BCE</p>
+        </div>
+    </div>
+
+    <script src="javascript.js"></script>
+</body>
+</html>
